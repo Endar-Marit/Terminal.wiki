@@ -1,12 +1,14 @@
 # How to build Microsoft Terminal
 
-## # Tools needed
-VS2017 or higher with the following packages ("Workloads" tab in Visual Studio Installer) 
-1.1 Desktop Development with C++
-1.2 Universal Windows Platform Development
-1.3 Windows 10 SDK (10.0.18362.0) Make sure you are on the latest insider build
-1.4 If you're running VS2019, you'll also need to install either v141 Toolset or v142 Toolset
-Git command-line tool Nuget.exe (Needed in build step 3, can be found in Terminal/dep/nuget)
+## # Tools needed  
+
+1. VS2017 or higher with the following packages ("Workloads" tab in Visual Studio Installer)
+    - 1.2 Desktop Development with C++
+    - 1.3 Universal Windows Platform Development
+    - 1.4 If you're running VS2019, you'll also need to install either v141 Toolset or v142 Toolset 
+2. Windows 10 SDK (10.0.18362.0) _Make sure you are on the latest insider build of Windows 10_  
+3. Git command-line tool  
+4. Nuget.exe (Needed in build step 3, can be found in Terminal/dep/nuget)
 
 ## # Build Steps
 1. git clone this repository, not download .zip file.
@@ -38,25 +40,25 @@ Then you'll find WSL in the drop-down menu of tab bar.
 
 Here're sample codes:
 
-`{`
-    `"guid": "{09dc5eef-6840-4050-ae69-21e55e6a2e62}",`
-    `"name": "WSL",`
-    `"colorscheme": "Campbell",`
-    `"historySize": 9001,`
-    `"snapOnInput": true,`
-    `"cursorColor": "#FFFFFF",`
-    `"cursorShape": "bar",`
-    `"commandline": "wsl.exe",`
-    `"fontFace": "Consolas",`
-    `"fontSize": 12,`
-    `"acrylicOpacity": 0.75,`
-    `"useAcrylic": true,`
-    `"closeOnExit": false,`
-    `"padding": "0, 0, 0, 0"`
+`{`  
+    `"guid": "{09dc5eef-6840-4050-ae69-21e55e6a2e62}",`  
+    `"name": "WSL",`  
+    `"colorscheme": "Campbell",`  
+    `"historySize": 9001,`  
+    `"snapOnInput": true,`  
+    `"cursorColor": "#FFFFFF",`  
+    `"cursorShape": "bar",`  
+    `"commandline": "wsl.exe",`  
+    `"fontFace": "Consolas",`  
+    `"fontSize": 12,`  
+    `"acrylicOpacity": 0.75,`  
+    `"useAcrylic": true,`  
+    `"closeOnExit": false,`  
+    `"padding": "0, 0, 0, 0"`  
 `}`
 
 
 ***
 
-Modified install instructions based on Terminal issue [489](https://github.com/microsoft/terminal/issues/489)
+Modified install instructions based on Terminal issue [489](https://github.com/microsoft/terminal/issues/489)  
 Thanks to [ZgblKylin](https://github.com/ZgblKylin) for the original post.
